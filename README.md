@@ -1,0 +1,3 @@
+# ProctorAI
+ProctorAI ensures fair and secure online examinations by combining AI-based video analysis and browser activity tracking. Students take exams through a secure interface while the system continuously analyzes behavior in real time. Any malpractice is automatically flagged and reported to the admin with evidence (screenshots/video logs). This system is suitable for colleges, universities, and remote assessments.
+![alt text](image.png)
